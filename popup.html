@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tab Renamer</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🏷️ Tab Renamer</h1>
+    
+    <div class="form-group">
+      <label for="tabName">新标签名称：</label>
+      <input type="text" id="tabName" placeholder="输入新的标签名称">
+    </div>
+    
+    <div class="button-group">
+      <button id="renameBtn" class="btn btn-primary">重命名</button>
+    </div>
+    
+    <div class="info">
+      <p>💡 提示：修改后的名称在页面刷新后仍会保持，关闭标签页后将恢复原名。</p>
+    </div>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
